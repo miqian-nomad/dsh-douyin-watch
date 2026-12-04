@@ -1,5 +1,13 @@
 # dsh-douyin-watch
 
+> **⚠️ 已封存（2026-12-04），本仓库归档为只读，不再更新。**
+>
+> **原因**：抖音开放平台在 2026-12-04 上线了官方命令行工具 `douyin-open-cli`（附带官方 Agent Skill）。作品发布、评论、搜索、作品与账号数据查询这些能力，交给官方通道更稳定——不依赖逆向接口，不会被网页改版打断。
+>
+> **后续**：新版本以官方 CLI 为基础重做，官方没有的能力（私信读写、互动通知、推荐流挑视频、视频转写与画面分析）再单独补上。本版仍可安装使用，但不再修复问题。
+>
+> 交接说明见文末「封存说明」。
+
 [![npm 版本](https://img.shields.io/npm/v/dsh-douyin-watch?label=npm)](https://www.npmjs.com/package/dsh-douyin-watch)
 [![License](https://img.shields.io/npm/l/dsh-douyin-watch)](LICENSE)
 [![Node](https://img.shields.io/node/v/dsh-douyin-watch)](package.json)
@@ -629,3 +637,14 @@ notice_list_v2[].comment.comment = {
 - **评论区自动回拆两类**：`commentAutoReplyWork`（自己作品下，默认开）/ `commentAutoReplyOthers`（别人视频下，默认关）。
 - **设置页**：吸顶快捷跳转（按卡片固定锚点）、状态卡改四格（今日额度 / 最后读取 / 签名直连 / 最后唤醒）、
   「已记住作品：N 个」、结尾「去 GitHub 点个星」。
+
+---
+
+## 封存说明（2026-12-04）
+
+- **封存版本**：`0.6.3`，最后一个 tag `v0.6.3-final`
+- **仓库状态**：GitHub 已归档为只读；npm 上的历史版本仍可安装
+- **为什么停**：抖音开放平台官方上线 `douyin-open-cli`，作品发布、评论、搜索、作品与账号数据查询这些能力交给官方通道——不依赖逆向接口，网页改版不会打断
+- **官方没有、必须自己做的**：私信读写（官方三个分身场景明确不通过 CLI 发私信）、互动通知、推荐流挑视频、视频转写与画面分析
+- **新版**：以官方 CLI 为基础重做，上述四项能力移植过去
+- **还能用吗**：`npm i dsh-douyin-watch` 仍可安装，配置与登录态不变，但不再修复问题
